@@ -14,7 +14,7 @@ I currently work at [**Haidi**](https://haidi.io), where I build end to end solu
 
 Previously, I have worked on a range of astronomy and astrophysics projects ranging from compact-object populations (merging binary black holes), three-dimensional structural inference of nearby galaxies (LMC), and the large-scale tidal environment of the Local Group.
 
-Outside of work, I'm interested in following innovative research in STEM fields, mainly astrophysics, computer science, AI and psychology. I unwind by sewing and doing random coding projects.
+Outside of work, I'm interested in following innovative research in STEM fields, mainly astrophysics, computer science, AI and psychology. I unwind by sewing and exploring random business opportunities.
 
 #### Let's connect!
 [<img alt="Gmail" src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />](mailto:jaindeepnika@gmail.com)
